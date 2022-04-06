@@ -25,7 +25,6 @@
 ### Open Community Survey
   * URL: http://www.OpenCommunitySurvey.org/
   * One Sheet: [General Overview](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-One-Sheet.pdf)
-
     #### Projects
     * [**NC Websites Overview**](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-NC-Websites-One-Sheet.pdf)
     * **EmpowerLA website Redesign** 
