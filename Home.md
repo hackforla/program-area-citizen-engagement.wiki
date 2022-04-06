@@ -3,6 +3,7 @@
 ## Projects
 * 311
   * URL: https://www.311-data.org/
+  * One Sheet: https://docs.google.com/document/d/1D-CoQMvdRP9IpHRLF3do8r4K-k6E3H5AKEaS5eIFolQ/preview
 * Access the Data
   * URL: http://accessthedata.org/
   * One Sheet: https://www.hackforla.org/assets/pdfs/Access-the-Data-One-Sheet.pdf
@@ -16,5 +17,5 @@
   * http://www.luckyparking.org/
   * One Sheet: none yet
 * Open Community Survey
-  * http://www.OpenCommunitySurvey.org/
+  * URL: http://www.OpenCommunitySurvey.org/
   * One Sheet: https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-One-Sheet.pdf
