@@ -19,7 +19,7 @@
   * One Sheet: https://www.hackforla.org/assets/pdfs/Food-Oasis-One-Sheet.pdf
 
 ### Lucky Parking
-  * http://www.luckyparking.org/
+  * URL: http://www.luckyparking.org/
   * One Sheet: none yet
 
 ### Open Community Survey
