@@ -1,5 +1,5 @@
 # Citizen Engagement
-<img src="https://user-images.githubusercontent.com/37763229/162333142-994a03e0-9178-4d0b-bad3-db9c7293a385.png" )We at Hack for LA are volunteers that believe in building technology and analyzing data to make it easier to participate effectively in your community.
+![Citizen Engagement](https://user-images.githubusercontent.com/37763229/162333142-994a03e0-9178-4d0b-bad3-db9c7293a385.png)We at Hack for LA are volunteers that believe in building technology and analyzing data to make it easier to participate effectively in your community.
 
 Below are our products that are making that happen. If you have a new idea, want to submit feedback that will guide the next iteration of an existing tool, or want to start working on a project team with us, please contact us at [citizenengagement@hackforla.org](mailto:citizenengagement@hackforla.org).
 
