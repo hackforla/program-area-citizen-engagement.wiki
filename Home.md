@@ -36,7 +36,7 @@ Read more about [LA’s Sustainable Development Goals](https://sdg.lamayor.org/a
   * URL: http://www.OpenCommunitySurvey.org/
   * One Sheet: [General Overview](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-One-Sheet.pdf)
     #### Initiatives
-    * **NC Websites**
+    * **NC Websites Analysis**
       * Overview: [General Overview](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-NC-Websites-One-Sheet.pdf)
     * **EmpowerLA Website Redesign** 
       * Overview: Needs to be created
