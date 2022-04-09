@@ -36,8 +36,10 @@ Read more about [LA’s Sustainable Development Goals](https://sdg.lamayor.org/a
   * URL: http://www.OpenCommunitySurvey.org/
   * One Sheet: [General Overview](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-One-Sheet.pdf)
     #### Initiatives
-    * [**NC Websites Overview**](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-NC-Websites-One-Sheet.pdf)
+    * **NC Websites
+      * Overview: [See this url](https://github.com/hackforla/product-management/blob/master/project-one-sheets/Open-Community-Survey-NC-Websites-One-Sheet.pdf)
     * **EmpowerLA Website Redesign** 
+      * Overview: Needs to be created
       * [Brigade Congress 2020 Presentation Video Recording](https://www.youtube.com/watch?v=TgAqb5jcSoY&list=PL65XgbSILalVD81qt-I_vfUJLEjhfdmXh&index=6&t=1s)
       * [Brigade Congress 2020 Presentation, slide deck](https://docs.google.com/presentation/d/1tfYUw0RrPOlhxAVDgMBzpuLSqliMLcw0Y1tCKGtLXOA/edit#slide=id.g9e2fd1b862_1_90) - see Speaker's notes for summary of talk
   
